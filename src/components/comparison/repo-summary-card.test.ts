@@ -177,10 +177,10 @@ describe('RepoBreakdownPanels', () => {
   it('renders language and contributor headings for both repositories', () => {
     const html = render(repoA, repoB);
 
-    expect(html).toContain('Languages · frontend');
-    expect(html).toContain('Languages · backend');
-    expect(html).toContain('Top Contributors · frontend');
-    expect(html).toContain('Top Contributors · backend');
+    expect(html).toContain('Languages · octo/frontend');
+    expect(html).toContain('Languages · octo/backend');
+    expect(html).toContain('Top Contributors · octo/frontend');
+    expect(html).toContain('Top Contributors · octo/backend');
   });
 
   it('renders empty language breakdown states for both repositories', () => {
